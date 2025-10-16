@@ -1,0 +1,35 @@
+body{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.box{
+    width: 800px;
+    height: 400px;
+    background-color: black;
+    /* border: 5px solid rgb(39, 33, 33); */
+    position:relative;
+    overflow: hidden;
+}
+.ball{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    animation: ball-x 4s infinite linear,ball-y 0.5s infinite ease-out  alternate;
+    position:absolute;
+}
+
+
+@keyframes ball-x{
+from{left:0%;}
+to{ left:90%;}
+}
+@keyframes ball-y{
+from{bottom:0%;}
+to{ bottom:60%;}
+} 
